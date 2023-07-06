@@ -1,13 +1,30 @@
 <details>
-<summary>Introduction to my GitHub</summary>
+<summary><b>Expanding/Collapsing Section</b></summary>
 
-## Knowledge Gain ########
+## Header 1 ########
+### Subheading 1 #######
 
-This is to start learning on how to create Github wiki.  
+SubHeader 1 - Line 1.  
 
-Line change. 
+SubHeader 1 - Line 2. 
 
-Same can be implemented in our real world project. 
+SubHeader 1 - Line 3. 
+
+### Subheading 2 ########
+
+SubHeader 2 - Line 1. 
+
+SubHeader 2 - Line 2. 
+
+SubHeader 2 - Line 3. 
+
+## Header 2 ########
+
+### Subheading 1 ########
+
+SubHeader 1 - Line 1. 
+
+
 
 | Column 1 | Column 2 |
 | -------- | -------- |
